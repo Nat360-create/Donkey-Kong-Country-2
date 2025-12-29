@@ -1,0 +1,12 @@
+[gd_scene load_steps=2 format=3]
+
+[node name="HUD" type="CanvasLayer"]
+script = null
+
+[node name="ScoreLabel" type="Label" parent="."]
+text = "Score: 0"
+position = Vector2( 8, 8 )
+
+[node name="SelectedLabel" type="Label" parent="."]
+text = "Selected: DIXIE"
+position = Vector2( 8, 28 )

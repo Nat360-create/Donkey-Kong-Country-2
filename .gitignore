@@ -1,0 +1,7 @@
+/.import/
+/.godot/
+export_presets.cfg
+*.import
+*.import3
+*.escn
+*.escn.import

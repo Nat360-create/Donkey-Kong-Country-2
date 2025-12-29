@@ -1,0 +1,22 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource path="res://game/main_menu.gd" type="Script" id=1]
+
+[node name="MainMenu" type="CanvasLayer"]
+script = ExtResource( 1 )
+
+[node name="Panel" type="Panel" parent="."]
+rect_position = Vector2( 20, 20 )
+rect_size = Vector2( 220, 140 )
+
+[node name="StartButton" type="Button" parent="Panel"]
+text = "Start"
+rect_position = Vector2( 12, 12 )
+
+[node name="ContinueButton" type="Button" parent="Panel"]
+text = "Continue"
+rect_position = Vector2( 12, 52 )
+
+[node name="QuitButton" type="Button" parent="Panel"]
+text = "Quit"
+rect_position = Vector2( 12, 92 )

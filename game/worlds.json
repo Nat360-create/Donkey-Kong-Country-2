@@ -1,0 +1,11 @@
+{
+  "worlds": [
+    {"id":1, "name":"Kongo Jungle", "levels": ["w1_l1","w1_l2","w1_l3","w1_l4","w1_l5","w1_l6","w1_l7"], "boss":"w1_boss", "secret_levels": []},
+    {"id":2, "name":"Creepy Caves", "levels": ["w2_l1","w2_l2","w2_l3","w2_l4","w2_l5","w2_l6","w2_l7"], "boss":"w2_boss", "secret_levels": []},
+    {"id":3, "name":"Haunted Harbor", "levels": ["w3_l1","w3_l2","w3_l3","w3_l4","w3_l5","w3_l6","w3_l7"], "boss":"w3_boss", "secret_levels": []},
+    {"id":4, "name":"Sky Islands", "levels": ["w4_l1","w4_l2","w4_l3","w4_l4","w4_l5","w4_l6","w4_l7"], "boss":"w4_boss", "secret_levels": []},
+    {"id":5, "name":"Molten Mines", "levels": ["w5_l1","w5_l2","w5_l3","w5_l4","w5_l5","w5_l6","w5_l7"], "boss":"w5_boss", "secret_levels": []},
+    {"id":6, "name":"Frost Fortress", "levels": ["w6_l1","w6_l2","w6_l3","w6_l4","w6_l5","w6_l6","w6_l7"], "boss":"w6_boss", "secret_levels": []},
+    {"id":7, "name":"Skull Citadel", "levels": ["w7_l1","w7_l2","w7_l3","w7_l4","w7_l5","w7_l6","w7_l7"], "boss":"w7_boss", "secret_levels": []}
+  ]
+}
